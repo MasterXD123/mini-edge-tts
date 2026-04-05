@@ -1,0 +1,37 @@
+{
+  "name": "mini-edge-tts",
+  "version": "2.0.0",
+  "description": "Ultra-fast Edge TTS library with caching, chunking, and CLI",
+  "main": "index.js",
+  "type": "commonjs",
+  "bin": {
+    "edge-tts": "./bin/edge-tts"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "node-edge-tts": "^1.2.10",
+    "commander": "^11.0.0"
+  },
+  "keywords": [
+    "tts",
+    "edge",
+    "audio",
+    "speech",
+    "text-to-speech"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "preferGlobal": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tu-usuario/mini-edge-tts"
+  },
+  "author": "",
+  "bugs": {
+    "url": "https://github.com/tu-usuario/mini-edge-tts/issues"
+  }
+}
